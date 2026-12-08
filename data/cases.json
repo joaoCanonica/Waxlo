@@ -14,7 +14,20 @@
     "etiqueta": "Cliente internacional",
     "frase": "Um café de Dublin escolheu a WAXLO para criar o seu site.",
     "descricao": "Site em inglês para o Happy Sheep Dublin, marca de café, doces e presentes com lojas em Dublin. Inclui seção de gift cards integrada ao Square, galeria e vídeo curto.",
-    "depoimento": ""
+    "depoimento": "",
+    "en": {
+      "nicho": "Coffee, sweets and gifts",
+      "etiqueta": "International client",
+      "frase": "A café in Dublin chose WAXLO to build its website.",
+      "descricao": "English-language website for Happy Sheep Dublin, a coffee, sweets and gifts brand with shops in Dublin. It includes a gift card section integrated with Square, a gallery and a short video."
+    },
+    "es": {
+      "nicho": "Café, dulces y regalos",
+      "cidade": "Dublín",
+      "etiqueta": "Cliente internacional",
+      "frase": "Una cafetería de Dublín eligió a WAXLO para crear su sitio web.",
+      "descricao": "Sitio web en inglés para Happy Sheep Dublin, marca de café, dulces y regalos con tiendas en Dublín. Incluye una sección de tarjetas de regalo integrada con Square, galería y un video corto."
+    }
   },
   {
     "slug": "tahon",
@@ -32,7 +45,15 @@
     "etiqueta": "",
     "frase": "",
     "descricao": "Site da TAH ON, marca de moda streetwear de Lages (SC).",
-    "depoimento": ""
+    "depoimento": "",
+    "en": {
+      "nicho": "Streetwear fashion",
+      "descricao": "Website for TAH ON, a streetwear fashion brand from Lages (SC), Brazil."
+    },
+    "es": {
+      "nicho": "Moda streetwear",
+      "descricao": "Sitio web de TAH ON, marca de moda streetwear de Lages (SC), Brasil."
+    }
   },
   {
     "slug": "vicore",
@@ -50,7 +71,15 @@
     "etiqueta": "",
     "frase": "",
     "descricao": "Site da Vicore, agência de marketing de conteúdo e posicionamento de Lages (SC).",
-    "depoimento": ""
+    "depoimento": "",
+    "en": {
+      "nicho": "Marketing and content",
+      "descricao": "Website for Vicore, a content marketing and brand positioning agency from Lages (SC), Brazil."
+    },
+    "es": {
+      "nicho": "Marketing y contenido",
+      "descricao": "Sitio web de Vicore, agencia de marketing de contenido y posicionamiento de Lages (SC), Brasil."
+    }
   },
   {
     "slug": "alto-da-serra",
@@ -68,7 +97,15 @@
     "etiqueta": "",
     "frase": "",
     "descricao": "Site do Alto da Serra, restaurante e churrascaria de Angatuba (SP).",
-    "depoimento": ""
+    "depoimento": "",
+    "en": {
+      "nicho": "Restaurant",
+      "descricao": "Website for Alto da Serra, a restaurant and steakhouse in Angatuba (SP), Brazil."
+    },
+    "es": {
+      "nicho": "Restaurante",
+      "descricao": "Sitio web de Alto da Serra, restaurante y parrilla de Angatuba (SP), Brasil."
+    }
   },
   {
     "slug": "sc-advocacia",
@@ -86,6 +123,14 @@
     "etiqueta": "",
     "frase": "",
     "descricao": "Site do escritório SC Advocacia, de Lages (SC).",
-    "depoimento": ""
+    "depoimento": "",
+    "en": {
+      "nicho": "Law firm",
+      "descricao": "Website for the SC Advocacia law firm, from Lages (SC), Brazil."
+    },
+    "es": {
+      "nicho": "Estudio jurídico",
+      "descricao": "Sitio web del estudio jurídico SC Advocacia, de Lages (SC), Brasil."
+    }
   }
 ]

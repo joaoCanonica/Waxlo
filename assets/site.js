@@ -5,6 +5,29 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
+  /* Textos da interface criados por JS, no idioma da página (<html lang>) */
+  var I18N = {
+    pt: {
+      skip: "Pular", pauseAnim: "Pausar animação", playAnim: "Reproduzir animação", pauseVid: "Pausar vídeo", playVid: "Reproduzir vídeo",
+      menuOpen: "Abrir menu", menuClose: "Fechar menu", live: function (n) { return "Site " + n + " ao vivo"; },
+      errSeg: "Conte qual é o segmento do seu negócio.", errOk: "Para continuar, aceite a Política de Privacidade.",
+      hello: "Olá, WAXLO! Quero um diagnóstico.", name: "Nome", seg: "Segmento", need: "Preciso de", site: "Já tenho site", msg: "Mensagem"
+    },
+    en: {
+      skip: "Skip", pauseAnim: "Pause animation", playAnim: "Play animation", pauseVid: "Pause video", playVid: "Play video",
+      menuOpen: "Open menu", menuClose: "Close menu", live: function (n) { return n + " website, live"; },
+      errSeg: "Tell us what type of business you have.", errOk: "To continue, please accept the Privacy Policy.",
+      hello: "Hi WAXLO! I'd like a diagnosis. (sent from the English website)", name: "Name", seg: "Business", need: "I need", site: "I already have a website", msg: "Message"
+    },
+    es: {
+      skip: "Omitir", pauseAnim: "Pausar animación", playAnim: "Reproducir animación", pauseVid: "Pausar video", playVid: "Reproducir video",
+      menuOpen: "Abrir menú", menuClose: "Cerrar menú", live: function (n) { return "Sitio de " + n + " en vivo"; },
+      errSeg: "Cuéntanos cuál es el rubro de tu negocio.", errOk: "Para continuar, acepta la Política de Privacidad.",
+      hello: "¡Hola, WAXLO! Quiero un diagnóstico. (enviado desde el sitio en español)", name: "Nombre", seg: "Rubro", need: "Necesito", site: "Ya tengo sitio web", msg: "Mensaje"
+    }
+  };
+  var t = I18N[(document.documentElement.lang || "pt").slice(0, 2).toLowerCase()] || I18N.pt;
+
   var root = document.documentElement;
   var MEDIA = {};
   try { MEDIA = JSON.parse(root.getAttribute("data-media") || "{}"); } catch (e) {}
@@ -33,7 +56,7 @@
     var skip = document.createElement("button");
     skip.type = "button";
     skip.className = "intro-ov__skip";
-    skip.textContent = "Pular";
+    skip.textContent = t.skip;
     ov.appendChild(skip);
     document.body.appendChild(ov);
     root.classList.add("intro-ready");
@@ -128,7 +151,7 @@
       var setHeroIcon = function () {
         var playing = !hv.paused;
         hb.innerHTML = playing ? ICON_PAUSE_S : ICON_PLAY_S;
-        hb.setAttribute("aria-label", playing ? "Pausar animação" : "Reproduzir animação");
+        hb.setAttribute("aria-label", playing ? t.pauseAnim : t.playAnim);
       };
       var tryPlay = function () {
         if (heroPaused || !heroVisible || document.hidden || !started) return;
@@ -175,14 +198,14 @@
     var focusables = function () { return [btn].concat($$("a, button", menu)); };
     var close = function (refocus) {
       btn.setAttribute("aria-expanded", "false");
-      btn.setAttribute("aria-label", "Abrir menu");
+      btn.setAttribute("aria-label", t.menuOpen);
       menu.hidden = true;
       document.body.style.overflow = "";
       if (refocus) btn.focus();
     };
     var open = function () {
       btn.setAttribute("aria-expanded", "true");
-      btn.setAttribute("aria-label", "Fechar menu");
+      btn.setAttribute("aria-label", t.menuClose);
       menu.hidden = false;
       document.body.style.overflow = "hidden";
       var first = $("a", menu);
@@ -201,6 +224,18 @@
       else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
     });
     window.addEventListener("resize", function () { if (window.innerWidth >= 960) close(false); });
+  }
+
+  /* Seletor de idioma: <details> já abre e fecha sozinho; aqui só fecha ao clicar fora, com Esc e ao abrir o menu */
+  var lang = $(".lang");
+  if (lang) {
+    var langSum = $("summary", lang);
+    document.addEventListener("click", function (e) { if (lang.open && !lang.contains(e.target)) lang.open = false; });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lang.open) { lang.open = false; langSum.focus(); }
+    });
+    lang.addEventListener("toggle", function () { if (lang.open && btn && btn.getAttribute("aria-expanded") === "true") btn.click(); });
+    if (btn) btn.addEventListener("click", function () { lang.open = false; });
   }
 
   /* Reveal on scroll */
@@ -231,7 +266,7 @@
     var setIcon = function () {
       var playing = !video.paused;
       pause.innerHTML = playing ? ICON_PAUSE : ICON_PLAY;
-      pause.setAttribute("aria-label", playing ? "Pausar vídeo" : "Reproduzir vídeo");
+      pause.setAttribute("aria-label", playing ? t.pauseVid : t.playVid);
     };
     var play = function () {
       if (userPaused) return;
@@ -281,7 +316,7 @@
       b.addEventListener("click", function () {
         var u = b.getAttribute("data-live");
         frame.src = u;
-        frame.title = "Site " + b.getAttribute("data-nome") + " ao vivo";
+        frame.title = t.live(b.getAttribute("data-nome"));
         url.textContent = u.replace(/^https?:\/\//, "");
         openLink.href = u;
         title.textContent = b.getAttribute("data-nome");
@@ -309,15 +344,15 @@
       var precisa = data.getAll("precisa").join(", ");
       var site = (data.get("tem_site") || "").toString();
       var msg = (data.get("mensagem") || "").toString().trim();
-      if (!seg) { err.textContent = "Conte qual é o segmento do seu negócio."; $("#f-seg").focus(); return; }
-      if (!$("#f-ok").checked) { err.textContent = "Para continuar, aceite a Política de Privacidade."; $("#f-ok").focus(); return; }
+      if (!seg) { err.textContent = t.errSeg; $("#f-seg").focus(); return; }
+      if (!$("#f-ok").checked) { err.textContent = t.errOk; $("#f-ok").focus(); return; }
       err.textContent = "";
-      var lines = ["Olá, WAXLO! Quero um diagnóstico."];
-      if (nome) lines.push("Nome: " + nome);
-      lines.push("Segmento: " + seg);
-      if (precisa) lines.push("Preciso de: " + precisa);
-      if (site) lines.push("Já tenho site: " + site);
-      if (msg) lines.push("Mensagem: " + msg);
+      var lines = [t.hello];
+      if (nome) lines.push(t.name + ": " + nome);
+      lines.push(t.seg + ": " + seg);
+      if (precisa) lines.push(t.need + ": " + precisa);
+      if (site) lines.push(t.site + ": " + site);
+      if (msg) lines.push(t.msg + ": " + msg);
       window.open("https://wa.me/" + WPP + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
     });
   }

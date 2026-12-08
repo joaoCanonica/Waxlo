@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const pages = ["index.html", "politica-de-privacidade/index.html", ...readdirSync(join(ROOT, "trabalhos")).map((s) => `trabalhos/${s}/index.html`)];
+const pages = ["", "en/", "es/"].flatMap((p) => { const d = { "": ["trabalhos", "politica-de-privacidade"], "en/": ["work", "privacy-policy"], "es/": ["trabajos", "politica-de-privacidad"] }[p]; return [`${p}index.html`, `${p}${d[1]}/index.html`, ...readdirSync(join(ROOT, p + d[0])).map((s) => `${p}${d[0]}/${s}/index.html`)]; });
 const css = readFileSync(join(ROOT, "src/site.css"), "utf8");
 const visible = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ");
 const checks = [];

@@ -1,5 +1,5 @@
 [
-  {"slug": "joao-canonica", "nome": "João Canonica", "cargo": "CEO", "descricao": "Responsável pelo desenvolvimento e inovação, fechamento das reuniões, comercial, relacionamento e crescimento dos clientes."},
-  {"slug": "joao-otavio-pereira", "nome": "João Otávio Pereira", "cargo": "CCO", "descricao": "Responsável pelas mídias sociais, o digital e as reuniões."},
-  {"slug": "marco-oliveira", "nome": "Marco Oliveira", "cargo": "CTO", "descricao": "Responsável pela estrutura dos projetos, desenvolvimento e suporte."}
+  {"slug":"joao-canonica","nome":"João Canonica","cargo":"CEO","descricao":"Responsável pelo desenvolvimento e inovação, fechamento das reuniões, comercial, relacionamento e crescimento dos clientes.","en":{"descricao":"Leads development and innovation, closes deals and handles sales, client relationships and client growth."},"es":{"descricao":"Responsable del desarrollo y la innovación, el cierre de reuniones, el área comercial, la relación con los clientes y su crecimiento."}},
+  {"slug":"joao-otavio-pereira","nome":"João Otávio Pereira","cargo":"CCO","descricao":"Responsável pelas mídias sociais, o digital e as reuniões.","en":{"descricao":"Leads social media, digital and client meetings."},"es":{"descricao":"Responsable de las redes sociales, lo digital y las reuniones."}},
+  {"slug":"marco-oliveira","nome":"Marco Oliveira","cargo":"CTO","descricao":"Responsável pela estrutura dos projetos, desenvolvimento e suporte.","en":{"descricao":"Leads project architecture, development and support."},"es":{"descricao":"Responsable de la estructura de los proyectos, el desarrollo y el soporte."}}
 ]
