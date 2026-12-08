@@ -1,9 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.waxlo.com.br/</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://www.waxlo.com.br/trabalhos/happy-sheep/</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://www.waxlo.com.br/trabalhos/tahon/</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://www.waxlo.com.br/trabalhos/vicore/</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://www.waxlo.com.br/trabalhos/alto-da-serra/</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://www.waxlo.com.br/politica-de-privacidade/</loc><lastmod>2026-10-07</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.waxlo.com.br/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/trabalhos/happy-sheep/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/happy-sheep/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/en/work/happy-sheep/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/happy-sheep/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/es/trabajos/happy-sheep/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/happy-sheep/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/happy-sheep/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/trabalhos/tahon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/tahon/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/en/work/tahon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/tahon/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/es/trabajos/tahon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/tahon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/tahon/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/trabalhos/vicore/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/vicore/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/en/work/vicore/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/vicore/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/es/trabajos/vicore/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/vicore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/vicore/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/trabalhos/alto-da-serra/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/alto-da-serra/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/en/work/alto-da-serra/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/alto-da-serra/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/es/trabajos/alto-da-serra/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/trabalhos/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/work/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/trabajos/alto-da-serra/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/trabalhos/alto-da-serra/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/politica-de-privacidade/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/politica-de-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/politica-de-privacidade/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/en/privacy-policy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/politica-de-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/politica-de-privacidade/"/>
+  </url>
+  <url>
+    <loc>https://www.waxlo.com.br/es/politica-de-privacidad/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.waxlo.com.br/politica-de-privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.waxlo.com.br/en/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.waxlo.com.br/es/politica-de-privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.waxlo.com.br/politica-de-privacidade/"/>
+  </url>
 </urlset>

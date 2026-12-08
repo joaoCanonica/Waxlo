@@ -1,6 +1,14 @@
 # Dados do site
 
-Depois de editar qualquer arquivo daqui, rode `node scripts/build.mjs` e faça commit dos arquivos gerados (index.html, trabalhos/, politica-de-privacidade/, sitemap.xml, robots.txt, assets/site.js).
+Depois de editar qualquer arquivo daqui, rode `node scripts/build.mjs` e faça commit dos arquivos gerados (index.html, trabalhos/, politica-de-privacidade/, en/, es/, sitemap.xml, robots.txt, assets/site.js).
+
+## Idiomas
+
+O site sai em português (raiz), inglês (`/en/`) e espanhol (`/es/`), com seletor de bandeira no cabeçalho e `hreflang` ligando as três versões.
+
+- Texto dos dados: o português fica no próprio item; a tradução fica nos blocos `"en"` e `"es"` do item (ex.: `"en": {"descricao": "..."}`). Em `cases.json` os campos traduzíveis são nicho, etiqueta, frase, descricao, depoimento (e cidade, opcional). Em `equipe.json`, descricao. Em `faq.json`, q e a.
+- Se você escrever um texto em português e esquecer a tradução, o build para e diz qual campo falta. Nada sai meio traduzido.
+- Textos fixos do site (menu, seções, botões, política de privacidade): `scripts/i18n.mjs`. Textos criados por JavaScript (erros do formulário, mensagem do WhatsApp): objeto `I18N` no início de `src/site.js`.
 
 - `empresa.json`: razaoSocial, cnpj, email. Vazio = a linha não aparece (rodapé, política e JSON-LD).
 - `cases.json`: só entra no site o case com `visible: true` (e `autorizado` diferente de false). Para publicar a SC Advocacia, troque `visible` para `true`.
